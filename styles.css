@@ -195,3 +195,6 @@ blockquote footer { margin-top: 1rem; font-size: .95rem; color: var(--muted); }
   .ai-cols, .build-list { grid-template-columns: minmax(0, 1fr); }
   .callout { flex-direction: column; align-items: flex-start; }
 }
+
+.notfound { min-height: 100vh; display: flex; align-items: center; }
+.notfound .lead { margin-bottom: 1.8rem; }
