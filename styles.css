@@ -168,3 +168,30 @@ blockquote footer { margin-top: 1rem; font-size: .95rem; color: var(--muted); }
 .sub { margin-top: clamp(3rem, 6vw, 4.5rem); font-size: clamp(1.6rem, 3vw, 2.3rem); }
 .bio.wrap { max-width: 70rem; }
 .bio p { max-width: 65ch; }
+
+/* executive-impact */
+.stats { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.stats + .stats-label { margin-top: 1.75rem; padding-top: 1.5rem; border-top: 1px solid var(--dark-line); }
+.stats-label { margin: 0 0 1rem; font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--dark-muted); }
+.stats-results dt { color: #e6d3ad; }
+.callout { display: flex; gap: 1.25rem; align-items: center; max-width: 62rem; margin-top: 1.5rem; padding: 1.25rem 1.5rem; background: var(--paper); border-left: 3px solid var(--accent); color: var(--ink); }
+.callout .metric { margin: 0; font-size: 2.6rem; flex: none; }
+.refs { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.refs h3 { font-size: 1.3rem; letter-spacing: -.02em; }
+.refs p { color: var(--muted); margin-top: .35rem; }
+.refs ul { list-style: none; padding: 0; margin: 1rem 0 0; display: flex; flex-wrap: wrap; gap: .6rem; }
+.refs li a { display: inline-block; padding: .45rem .9rem; border: 1px solid var(--line); border-radius: 99px; background: var(--paper); font-weight: 650; text-decoration: none; }
+.refs li a:hover { border-color: var(--accent); }
+.ai-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; margin: 2rem 0 1.5rem; }
+.ai-cols .principle p { color: var(--muted); }
+#ai details { max-width: 46rem; }
+.build-list { list-style: none; padding: 0; margin: 1.75rem 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem 2.5rem; }
+.build-list li { border-top: 1px solid var(--line); padding-top: .9rem; }
+.build-list h3 { font-size: 1.15rem; letter-spacing: -.01em; }
+.build-list p { color: var(--muted); margin-top: .35rem; font-size: .98rem; }
+.contact .actions a:not(.btn) { color: var(--brass); }
+@media (max-width: 860px) {
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ai-cols, .build-list { grid-template-columns: minmax(0, 1fr); }
+  .callout { flex-direction: column; align-items: flex-start; }
+}
